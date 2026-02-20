@@ -1,0 +1,5 @@
+Strategy,Precision@5,NDCG@10,p99 Latency (ms),Cost per Query ($)
+BM25,0.62,0.68,12,0.0001
+Dense,0.71,0.76,25,0.0008
+Hybrid,0.79,0.83,32,0.0009
+Hybrid+Rerank,0.86,0.89,58,0.0023

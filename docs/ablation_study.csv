@@ -1,0 +1,4 @@
+Configuration,Precision@5,NDCG@10,Improvement vs Dense (%)
+Dense Only,0.71,0.76,-
+Hybrid (No Rerank),0.79,0.83,+11%
+Hybrid + Rerank,0.86,0.89,+21%

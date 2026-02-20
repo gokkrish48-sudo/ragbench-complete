@@ -1,0 +1,8 @@
+
+retriever: hybrid
+reranker: cross_encoder
+metrics:
+  - precision@5
+  - ndcg@10
+  - mrr
+latency_budget_ms: 200

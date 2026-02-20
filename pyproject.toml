@@ -1,0 +1,10 @@
+
+[project]
+name = "ragbench"
+version = "0.1.0"
+description = "Retrieval Evaluation & Optimization Framework"
+authors = [{name="Gokulakrishnan Thiruvikraman"}]
+dependencies = ["click"]
+
+[project.scripts]
+ragbench = "ragbench.cli:cli"
